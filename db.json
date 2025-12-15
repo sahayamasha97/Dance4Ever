@@ -1,0 +1,34 @@
+{
+  "User": [
+    {
+      "id": "608f",
+      "userName": "masha",
+      "userEmail": "masha@gmail.com",
+      "userNumber": "8978675645",
+      "userPassword": "masha@pass123",
+      "userLevel": "Bignner",
+      "userLocation": "Nagercoil",
+      "userRole": "user"
+    },
+    {
+      "id": "608f",
+      "userName": "admin",
+      "userEmail": "admin@gmail.com",
+      "userNumber": "8978909890",
+      "userPassword": "admin@pass123",
+      "userLevel": "admin",
+      "userLocation": "India",
+      "userRole": "admin"
+    },
+    {
+      "id": "dcc3",
+      "userName": "manish",
+      "userEmail": "manish@gmail.com",
+      "userNumber": "7889678978",
+      "userPassword": "manish@pass123",
+      "userLevel": "Average",
+      "userLocation": "chennai",
+      "userRole": "user"
+    }
+  ]
+}
